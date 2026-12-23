@@ -24,7 +24,7 @@ type GPT struct {
 
 type ChatCompletionRequest struct {
 	Model       string          `json:"model"`
-	Temperature float64         `json:"temperature,omitempty"`
+	Temperature float64         `json:"temperature"`
 	Messages    []*ChatMessage  `json:"messages"`
 	Functions   []FunctionSpecs `json:"functions,omitempty"`
 }
